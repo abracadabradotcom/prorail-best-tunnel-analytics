@@ -1,0 +1,51 @@
+# Environment & secrets
+.env
+.env.*
+!.env.example
+*.pem
+*.key
+
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+.venv/
+venv/
+.pytest_cache/
+.ipynb_checkpoints/
+
+# Raw & proprietary datasets (ProRail confidentiality)
+*.csv
+*.xlsx
+*.xls
+*.parquet
+*.7z
+*.zip
+*.tar
+*.gz
+*.db
+*.sqlite
+*.sqlite3
+
+# Audio & video
+*.mp3
+*.mp4
+*.wav
+*.mov
+*.avi
+
+# Local ProRail data folders, files & generated reports/dumps
+opgeschoonde data/
+niet opgeschoonde data/
+storingen (RVO's)/
+outputs/
+Data Challenge - Spoortunnel Best.7z
+Signaalwoordenboek BETTL - v4.xlsx
+readme-leesmij.txt
+
+# IDE & OS
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
+*.log
